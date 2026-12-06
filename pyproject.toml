@@ -1,6 +1,6 @@
 [project]
 name = "vgi-ckan-worker"
-version = "0.2.0"
+version = "0.2.1"
 description = "Any CKAN open-data portal (datasets, resources, DataStore) as DuckDB SQL: a Query.Farm VGI worker."
 readme = "README.md"
 license = "MIT-0"
